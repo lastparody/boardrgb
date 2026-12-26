@@ -6,20 +6,26 @@ Copyright (c) 2026 Ozkan Tanrikulu. All Rights Reserved.
    and compile this software from source solely for your own personal,
    non-commercial use.
 
-2. Restrictions
+2. Community Contributions & Pull Requests
+   You are permitted to fork the official repository on GitHub and make
+   modifications strictly for the purpose of submitting Pull Requests, bug
+   fixes, translations, or hardware support improvements back to the official
+   repository (https://github.com/lastparody/boardrgb).
+
+   By submitting a Pull Request or contribution, you grant the copyright
+   holder a perpetual, worldwide, royalty-free, irrevocable license to use,
+   modify, and publish your contribution as part of BoardRGB under this
+   license.
+
+3. Restrictions
    Without prior written permission from the copyright holder, you may NOT:
-   - Modify, adapt, or create derivative works and publish, share, or
-     distribute them in source or binary form.
+   - Publish, share, or distribute modified versions or derivative works in
+     source or binary form outside of Pull Requests to the official repository.
    - Redistribute, re-upload, mirror, or repackage the source code or
      compiled executables on any third-party website, repository, or platform.
    - Use the software or its source code for commercial purposes, sell it,
      or bundle it with commercial products or services.
    - Remove or alter copyright notices, author attribution, or this license.
-
-3. Contributions
-   Submitting bug reports or pull requests to the official repository does
-   not grant redistribution or derivative distribution rights outside the
-   official repository.
 
 4. Disclaimer
    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR

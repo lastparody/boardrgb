@@ -90,11 +90,15 @@ C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /codepage:65001 
 
 </details>
 
+## Katkıda Bulunma
+
+Kendi anakartınızla test sonuçlarını paylaşmak, yeni anakart desteği eklemek veya hata bildirmek için `BoardRGB.exe --info` çıktısıyla Issue açabilir ya da doğrudan bu repoya Pull Request gönderebilirsiniz.
+
 ## Lisans
 
 [Kaynak Kodu Açık / Tüm Hakları Saklıdır](LICENSE) · v2.0 · Özkan Tanrıkulu 2026
 
-Kaynak kod inceleme ve kişisel kullanım amacıyla kendiniz derleyebilmeniz için açıktır. Yazılımın veya kaynak kodunun değiştirilerek ya da değiştirilmeden paylaşılması, yeniden dağıtılması ve ticari amaçla kullanılması yazılı izin olmadan yasaktır.
+Kaynak kod inceleme, kişisel kullanım için derleme ve bu repoya Pull Request ile katkı sağlama amacıyla açıktır. Yazılımın veya kaynak kodunun yazılı izin olmadan başka mecralarda paylaşılması, değiştirilerek dağıtılması ve ticari amaçla kullanılması yasaktır.
 
 ---
 
@@ -190,8 +194,12 @@ C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /codepage:65001 
 
 </details>
 
+## Contributing
+
+To share hardware test results, report a bug, or add support for a new motherboard, open an Issue with your `BoardRGB.exe --info` output or submit a Pull Request directly to this repository.
+
 ## License
 
 [Source-Available / All Rights Reserved](LICENSE) · v2.0 · Özkan Tanrıkulu 2026
 
-The source code is published for transparency and personal self-building. Modifying and sharing, redistributing, re-uploading, or using this software commercially without prior written permission is prohibited.
+The source code is published for transparency, personal self-building, and Pull Request contributions to this repository. Redistributing, publishing modified versions elsewhere, re-uploading, or commercial use without prior written permission is prohibited.
