@@ -5,6 +5,10 @@
 
 Modern **Gigabyte / AORUS**, **ASUS**, **ASRock**, **MSI**, **Lenovo Legion** ve standart **HID LampArray** anakartlar ile kasa ARGB/RGB aydınlatması için sürücüsüz, tek dosyalı Windows kontrol aracı.
 
+<p align="center">
+  <img src="assets/screenshot-tr.png" alt="BoardRGB Türkçe arayüz ekran görüntüsü" width="460">
+</p>
+
 ## Neden BoardRGB?
 
 Anakart ve kasa aydınlatmasını yönetmek için çoğu zaman GCC, Armoury Crate, MSI Center ve Polychrome gibi arka planda sürekli RAM tüketen, ağ kullanıp veri toplayan üretici yazılımları ya da sistemde sürekli açık kalması gereken harici RGB araçları kullanılıyor. 
@@ -108,6 +112,10 @@ Kaynak kod inceleme, kişisel kullanım için derleme ve bu repoya Pull Request 
 # BoardRGB
 
 A zero-driver, single-file Windows utility for controlling ARGB/RGB lighting on modern **Gigabyte / AORUS**, **ASUS**, **ASRock**, **MSI**, **Lenovo Legion**, and standard **HID LampArray** motherboards.
+
+<p align="center">
+  <img src="assets/screenshot-en.png" alt="BoardRGB English interface screenshot" width="460">
+</p>
 
 ## Why BoardRGB?
 
