@@ -1,0 +1,42 @@
+name: Build and Release BoardRGB
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Compile BoardRGB.exe with built-in csc.exe
+        shell: powershell
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\build.ps1
+          $hash = (Get-FileHash .\dist\BoardRGB.exe -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$hash  BoardRGB.exe" | Out-File -FilePath .\dist\SHA256SUMS.txt -Encoding ascii
+          Get-Content .\dist\SHA256SUMS.txt
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: BoardRGB-Windows
+          path: |
+            dist/BoardRGB.exe
+            dist/SHA256SUMS.txt
+
+      - name: Attach assets to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/BoardRGB.exe
+            dist/SHA256SUMS.txt
+          generate_release_notes: true
