@@ -7,7 +7,7 @@ Modern **Gigabyte / AORUS**, **ASUS**, **ASRock**, **MSI**, **Lenovo Legion** ve
 
 ## Neden BoardRGB?
 
-Anakart ve kasa aydınlatmasını yönetmek için çoğu zaman GCC, Armoury Crate, MSI Center ve Polychrome gibi arka planda sürekli RAM tüketen, ağ kullanıp veri toplayan üretici yazılımları ya da sistemde sürekli açık kalması gereken harici RGB araçları kullanılıyor. SMBus kullanan eski araçlar ise anti-cheat sistemleri ve Windows Defender ile çakışan çekirdek sürücüleri gerektiriyor.
+Anakart ve kasa aydınlatmasını yönetmek için çoğu zaman GCC, Armoury Crate, MSI Center ve Polychrome gibi arka planda sürekli RAM tüketen, ağ kullanıp veri toplayan üretici yazılımları ya da sistemde sürekli açık kalması gereken harici RGB araçları kullanılıyor. 
 
 - **Ayarla, Kaydet, İstersen Sil:** Mevcut alternatiflerin aksine aydınlatmanın korunması için bir uygulamanın sürekli arka planda çalışmasına veya sistemde kalmasına gerek yoktur. Ayarlar destekleyen anakartlarda doğrudan kontrolcünün donanım belleğine yazılır; sonrasında programı silseniz bile aydınlatmanız korunur. Otomatik başlatma kurulduğunda Hızlı Başlatma ve uyku dönüşlerinde de siyah komut satırı görünmeden sistem servisi gibi yalnızca açılış anında çalışır, arka planda sıfır kaynak tüketir.
 - **Sıfır Kernel Sürücüsü:** Yalnızca standart Windows kullanıcı modu USB HID arayüzü `hid.dll` üzerinden çalışır. `WinRing0` benzeri çekirdek sürücüsü içermez; **Riot Vanguard, FACEIT AC, EAC, BattlEye, Windows Defender ve Çekirdek Yalıtımı** ile tam uyumludur.
@@ -111,7 +111,7 @@ A zero-driver, single-file Windows utility for controlling ARGB/RGB lighting on 
 
 ## Why BoardRGB?
 
-Managing motherboard and case lighting typically means running vendor suites like GCC, Armoury Crate, MSI Center, and Polychrome that continuously consume RAM, use network bandwidth, and collect telemetry in the background, or keeping third-party RGB apps open in memory. Legacy SMBus-based utilities also rely on kernel drivers that conflict with anti-cheat systems and Windows Defender.
+Managing motherboard and case lighting typically means running vendor suites like GCC, Armoury Crate, MSI Center, and Polychrome that continuously consume RAM, use network bandwidth, and collect telemetry in the background, or keeping third-party RGB apps open in memory.
 
 - **Set, Save, Even Delete:** Unlike existing alternatives, no app needs to stay installed or run in the background to keep your lighting intact. On supported motherboards, settings are written straight to the controller's onboard hardware memory, so your lighting stays preserved even if you delete the program afterward. When auto-start is installed, it runs silently like a system service with no console window flashing on boot, Fast Startup, or sleep wake, running only at startup with zero background usage.
 - **Zero Kernel Drivers:** Communicates strictly through the standard Windows user-mode USB HID API `hid.dll`. No `WinRing0` or unsigned drivers; fully compatible with **Riot Vanguard, FACEIT AC, EAC, BattlEye, Windows Defender, and Core Isolation**.
